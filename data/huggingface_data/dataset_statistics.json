@@ -1,0 +1,33 @@
+{
+  "total_samples": 8249,
+  "sources": {
+    "project_gutenberg": 6000,
+    "arxiv": 2249
+  },
+  "categories": {
+    "literature": 4020,
+    "mathematics": 683,
+    "interdisciplinary": 154,
+    "political_science": 892,
+    "engineering": 1235,
+    "social_sciences": 729,
+    "natural_sciences": 100,
+    "philosophy": 359,
+    "formal_logic": 77
+  },
+  "complexity_distribution": {
+    "0.5-0.6": 0,
+    "0.6-0.7": 5964,
+    "0.7-0.8": 2057,
+    "0.8-0.9": 215,
+    "0.9-1.0": 13
+  },
+  "word_count_stats": {
+    "min": 103,
+    "max": 200,
+    "mean": 184.1946902654867,
+    "median": 180.0,
+    "std": 8.304203296586172
+  },
+  "avg_complexity": 0.6515173321632808
+}

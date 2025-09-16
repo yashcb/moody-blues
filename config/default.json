@@ -1,0 +1,39 @@
+{
+  "model": {
+    "vocab_size": 53261,
+    "geometric_dim": 128,
+    "connection_points": 16,
+    "max_length": 256
+  },
+  "training": {
+    "batch_size": 8,
+    "learning_rate": 1e-4,
+    "num_epochs": 10,
+    "warmup_steps": 500,
+    "weight_decay": 0.01,
+    "gradient_clip_norm": 1.0
+  },
+  "data": {
+    "dataset_path": "data/huggingface_data/huggingface_combined_dataset.jsonl",
+    "processed_data_dir": "data/processed",
+    "vocab_size": 50000,
+    "max_length": 256,
+    "train_ratio": 0.8,
+    "val_ratio": 0.1
+  },
+  "hardware": {
+    "device": "auto",
+    "mixed_precision": true,
+    "pin_memory": true
+  },
+  "checkpoints": {
+    "save_dir": "checkpoints",
+    "save_every_n_epochs": 2,
+    "keep_last_n": 3
+  },
+  "inference": {
+    "temperature": 0.8,
+    "max_length": 100,
+    "do_sample": true
+  }
+}
