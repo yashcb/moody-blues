@@ -1,0 +1,93 @@
+{
+    "model": {
+        "name": "Enhanced Geometric Language Model",
+        "version": "2.0",
+        "architecture": "enhanced_geometric_glm",
+        "vocab_size": 32000,
+        "geometric_dim": 128,
+        "connection_points": 16,
+        "max_length": 512,
+        "num_attention_heads": 8,
+        "attention_head_dim": 64,
+        "attention_specializations": [
+            "spatial",
+            "connection", 
+            "energy",
+            "semantic",
+            "general",
+            "general",
+            "general",
+            "general"
+        ]
+    },
+    "training": {
+        "batch_size": 32,
+        "learning_rate": 2e-4,
+        "num_epochs": 50,
+        "warmup_steps": 1000,
+        "weight_decay": 0.01,
+        "gradient_clip_norm": 1.0,
+        "diversity_loss_weight": 0.1,
+        "attention_recovery_target": 6,
+        "save_every_n_steps": 1000,
+        "eval_every_n_steps": 500,
+        "early_stopping_patience": 5
+    },
+    "data": {
+        "train_path": "data/processed_data/train.jsonl",
+        "val_path": "data/processed_data/val.jsonl", 
+        "test_path": "data/processed_data/test.jsonl",
+        "tokenizer_path": "data/processed_data/tokenizer.pkl",
+        "max_sequence_length": 512,
+        "shuffle": true,
+        "num_workers": 4
+    },
+    "optimization": {
+        "optimizer": "AdamW",
+        "scheduler": "cosine_annealing",
+        "gradient_accumulation_steps": 4,
+        "mixed_precision": true,
+        "compile_model": true,
+        "memory_efficient_attention": true
+    },
+    "enhanced_features": {
+        "assembly_collapse_prevention": true,
+        "attention_recovery": true,
+        "diversity_regularization": true,
+        "semantic_compatibility": true,
+        "multi_scale_compatibility": true,
+        "geometric_specialization": true
+    },
+    "monitoring": {
+        "track_attention_heads": true,
+        "track_assembly_diversity": true,
+        "track_geometric_compatibility": true,
+        "log_attention_diagnostics": true,
+        "save_attention_visualizations": false,
+        "wandb_project": "enhanced-geometric-glm",
+        "wandb_entity": null
+    },
+    "checkpointing": {
+        "save_dir": "experiments/enhanced_training/checkpoints",
+        "save_best_only": false,
+        "save_top_k": 3,
+        "monitor_metric": "val_loss",
+        "mode": "min"
+    },
+    "inference": {
+        "temperature": 0.8,
+        "do_sample": true,
+        "top_k": 50,
+        "top_p": 0.9,
+        "repetition_penalty": 1.1,
+        "max_new_tokens": 256,
+        "use_cache": true,
+        "return_attention_diagnostics": true
+    },
+    "compatibility": {
+        "backward_compatible": true,
+        "fallback_to_standard_attention": false,
+        "preserve_original_tokenizer": true,
+        "checkpoint_migration": true
+    }
+}

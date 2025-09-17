@@ -8,7 +8,11 @@ This is the production-ready implementation of the architecture that
 successfully trained the 257M parameter model.
 """
 
-from .models import GeometricLanguageModel, A100AdvancedGeometricGLM
+from .models import (
+    GeometricLanguageModel, 
+    GeometricLanguageModelLegacy,
+    A100AdvancedGeometricGLM  # Hardware-specific legacy alias
+)
 from .inference import GeometricInference, load_model
 from .data import prepare_training_data, TrainingExample
 
@@ -17,7 +21,8 @@ __author__ = "Geometric GLM Team"
 
 __all__ = [
     'GeometricLanguageModel',
-    'A100AdvancedGeometricGLM',  # Backward compatibility
+    'GeometricLanguageModelLegacy',
+    'A100AdvancedGeometricGLM',  # Hardware-specific legacy alias
     'GeometricInference', 
     'load_model',
     'prepare_training_data',
