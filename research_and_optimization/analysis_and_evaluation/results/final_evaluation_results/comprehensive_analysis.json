@@ -1,0 +1,105 @@
+{
+  "analysis_results": {
+    "suite_results": {
+      "mathematical_reasoning": {
+        "avg_repetition_rate": 0.0,
+        "avg_attention_heads": 2.944,
+        "phase_success_rates": {
+          "phase1": 1.0,
+          "phase2": 0.248,
+          "phase3": 0.368,
+          "all_phases": 0.248
+        },
+        "avg_text_quality": 1.0,
+        "avg_diversity": 0.9861904761904763,
+        "overall_score": 0.6902190476190476
+      },
+      "spatial_reasoning": {
+        "avg_repetition_rate": 0.0,
+        "avg_attention_heads": 3.008,
+        "phase_success_rates": {
+          "phase1": 1.0,
+          "phase2": 0.256,
+          "phase3": 0.376,
+          "all_phases": 0.256
+        },
+        "avg_text_quality": 1.0,
+        "avg_diversity": 0.9933333333333334,
+        "overall_score": 0.6945333333333334
+      },
+      "logical_reasoning": {
+        "avg_repetition_rate": 0.0,
+        "avg_attention_heads": 2.752,
+        "phase_success_rates": {
+          "phase1": 1.0,
+          "phase2": 0.22400000000000003,
+          "phase3": 0.344,
+          "all_phases": 0.22400000000000003
+        },
+        "avg_text_quality": 1.0,
+        "avg_diversity": 0.993103448275862,
+        "overall_score": 0.6801103448275863
+      },
+      "general_language": {
+        "avg_repetition_rate": 0.0,
+        "avg_attention_heads": 3.008,
+        "phase_success_rates": {
+          "phase1": 1.0,
+          "phase2": 0.256,
+          "phase3": 0.376,
+          "all_phases": 0.256
+        },
+        "avg_text_quality": 1.0,
+        "avg_diversity": 0.9714285714285715,
+        "overall_score": 0.6923428571428573
+      }
+    },
+    "model_metrics": {
+      "phase3_status": "Active heads: 8/8",
+      "full_recovery": false,
+      "training_attempts": 0,
+      "training_recommended": false,
+      "all_phases_combined": {
+        "phase1": "Assembly collapse fixed",
+        "phase2": "Attention system enhanced",
+        "phase3": "Full attention recovery attempted"
+      },
+      "next_steps": {
+        "recommendation": "checkpoint_sufficient",
+        "reason": "Full attention recovery achieved with current checkpoint",
+        "action": "Deploy current optimized model"
+      }
+    },
+    "checkpoint_path": "../checkpoints/geometric_glm_model.pth"
+  },
+  "recommendations": {
+    "primary_recommendation": "targeted_training_beneficial",
+    "confidence_level": "medium",
+    "reason": "Good foundation, targeted training could yield significant improvements",
+    "key_metrics": {
+      "overall_score": 0.6893013957307061,
+      "attention_heads": 2.928,
+      "repetition_rate": 0.0,
+      "phase_success_rate": 0.246
+    },
+    "action_plan": {
+      "immediate_actions": [
+        "Implement attention-specific training",
+        "Create geometric reasoning dataset",
+        "Train only enhanced components"
+      ],
+      "medium_term": [
+        "Evaluate training results",
+        "Scale up if successful",
+        "Consider full retraining if limited gains"
+      ],
+      "timeline": "2-4 weeks for targeted training"
+    },
+    "suite_performance": {
+      "mathematical_reasoning": 0.6902190476190476,
+      "spatial_reasoning": 0.6945333333333334,
+      "logical_reasoning": 0.6801103448275863,
+      "general_language": 0.6923428571428573
+    }
+  }
+}

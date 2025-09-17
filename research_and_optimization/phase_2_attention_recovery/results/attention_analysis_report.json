@@ -1,0 +1,246 @@
+{
+  "attention_analysis": {
+    "num_layers": 1,
+    "layer_analyses": [
+      {
+        "layer": 0,
+        "shape": [
+          1,
+          1,
+          4,
+          4
+        ],
+        "num_heads": 1,
+        "head_analyses": [
+          {
+            "head": 0,
+            "attention_entropy": 2.6693191528320312,
+            "max_attention_weight": 0.5122352838516235,
+            "weight_variance": 0.014219366014003754,
+            "diagonal_strength": 0.2401326447725296,
+            "off_diagonal_strength": 0.1899668425321579,
+            "average_row_entropy": 1.2830246686935425,
+            "attention_matrix": [
+              [
+                0.11011242121458054,
+                0.2184549868106842,
+                0.5122352838516235,
+                0.15919730067253113
+              ],
+              [
+                0.15879586338996887,
+                0.305223286151886,
+                0.25398069620132446,
+                0.2820001542568207
+              ],
+              [
+                0.17583878338336945,
+                0.26734405755996704,
+                0.3952660858631134,
+                0.1615510731935501
+              ],
+              [
+                0.1659706085920334,
+                0.18588019907474518,
+                0.49822044372558594,
+                0.1499287486076355
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "global_patterns": {
+      "average_entropy": 2.6693191528320312,
+      "entropy_variance": 0.0,
+      "average_max_weight": 0.5122352838516235,
+      "average_weight_variance": 0.014219366014003754,
+      "total_heads_analyzed": 1
+    },
+    "collapse_indicators": {
+      "low_entropy_heads": 0,
+      "high_focus_heads": 0,
+      "uniform_attention_ratio": 0.0,
+      "attention_collapse_detected": "False"
+    }
+  },
+  "multi_head_analysis": {
+    "layer_diversities": [],
+    "global_diversity": {
+      "overall_head_similarity": 0,
+      "similarity_variance": 0,
+      "diversity_score": 0,
+      "high_similarity_pairs": 0,
+      "total_head_pairs": 0
+    }
+  },
+  "semantic_analysis": {
+    "prompt_analyses": [
+      {
+        "prompt": "What is the meaning",
+        "tokens": [
+          "what",
+          "is",
+          "the",
+          "meaning"
+        ],
+        "attention_patterns": {
+          "num_layers": 1,
+          "layer_analyses": [
+            {
+              "layer": 0,
+              "shape": [
+                1,
+                1,
+                4,
+                4
+              ],
+              "num_heads": 1,
+              "head_analyses": [
+                {
+                  "head": 0,
+                  "attention_entropy": 2.6693191528320312,
+                  "max_attention_weight": 0.5122352838516235,
+                  "weight_variance": 0.014219366014003754,
+                  "diagonal_strength": 0.2401326447725296,
+                  "off_diagonal_strength": 0.1899668425321579,
+                  "average_row_entropy": 1.2830246686935425,
+                  "attention_matrix": [
+                    [
+                      0.11011242121458054,
+                      0.2184549868106842,
+                      0.5122352838516235,
+                      0.15919730067253113
+                    ],
+                    [
+                      0.15879586338996887,
+                      0.305223286151886,
+                      0.25398069620132446,
+                      0.2820001542568207
+                    ],
+                    [
+                      0.17583878338336945,
+                      0.26734405755996704,
+                      0.3952660858631134,
+                      0.1615510731935501
+                    ],
+                    [
+                      0.1659706085920334,
+                      0.18588019907474518,
+                      0.49822044372558594,
+                      0.1499287486076355
+                    ]
+                  ]
+                }
+              ]
+            }
+          ],
+          "global_patterns": {
+            "average_entropy": 2.6693191528320312,
+            "entropy_variance": 0.0,
+            "average_max_weight": 0.5122352838516235,
+            "average_weight_variance": 0.014219366014003754,
+            "total_heads_analyzed": 1
+          },
+          "collapse_indicators": {
+            "low_entropy_heads": 0,
+            "high_focus_heads": 0,
+            "uniform_attention_ratio": 0.0,
+            "attention_collapse_detected": "False"
+          }
+        },
+        "semantic_analysis": {
+          "token_count": 4,
+          "content_word_ratio": 0.25,
+          "function_word_ratio": 0.75,
+          "is_question": true
+        }
+      },
+      {
+        "prompt": "Mathematics is beautiful",
+        "tokens": [
+          "mathematics",
+          "is",
+          "beautiful"
+        ],
+        "attention_patterns": {
+          "num_layers": 1,
+          "layer_analyses": [
+            {
+              "layer": 0,
+              "shape": [
+                1,
+                1,
+                3,
+                3
+              ],
+              "num_heads": 1,
+              "head_analyses": [
+                {
+                  "head": 0,
+                  "attention_entropy": 2.026360511779785,
+                  "max_attention_weight": 0.6463902592658997,
+                  "weight_variance": 0.03192194923758507,
+                  "diagonal_strength": 0.4108806550502777,
+                  "off_diagonal_strength": 0.1963731199502945,
+                  "average_row_entropy": 0.9277482032775879,
+                  "attention_matrix": [
+                    [
+                      0.17549309134483337,
+                      0.3895002603530884,
+                      0.43500664830207825
+                    ],
+                    [
+                      0.13707758486270905,
+                      0.4107585549354553,
+                      0.45216381549835205
+                    ],
+                    [
+                      0.0297450739890337,
+                      0.3238646686077118,
+                      0.6463902592658997
+                    ]
+                  ]
+                }
+              ]
+            }
+          ],
+          "global_patterns": {
+            "average_entropy": 2.026360511779785,
+            "entropy_variance": 0.0,
+            "average_max_weight": 0.6463902592658997,
+            "average_weight_variance": 0.03192194923758507,
+            "total_heads_analyzed": 1
+          },
+          "collapse_indicators": {
+            "low_entropy_heads": 0,
+            "high_focus_heads": 0,
+            "uniform_attention_ratio": 0.0,
+            "attention_collapse_detected": "False"
+          }
+        },
+        "semantic_analysis": {
+          "token_count": 3,
+          "content_word_ratio": 0.3333333333333333,
+          "function_word_ratio": 0.3333333333333333,
+          "is_question": false
+        }
+      }
+    ],
+    "semantic_patterns": {},
+    "attention_semantic_alignment": {
+      "average_attention_entropy": 2.347839832305908,
+      "prompts_analyzed": 2,
+      "semantic_diversity_score": 1.0
+    }
+  },
+  "test_prompts": [
+    "What is the meaning",
+    "Mathematics is beautiful"
+  ],
+  "model_info": {
+    "model_path": "checkpoints/geometric_glm_model.pth",
+    "vocab_size": 30745,
+    "device": "cuda:0"
+  }
+}
